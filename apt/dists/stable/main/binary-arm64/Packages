@@ -1,18 +1,4 @@
 Package: stategraph
-Version: 4.0.4
-Architecture: arm64
-Maintainer: Stategraph <support@stategraph.com>
-Filename: pool/stategraph_4.0.4_arm64.deb
-Size: 30649674
-MD5sum: 65bc4cfac7fdab4b869fb723b3180e8b
-SHA1: e390d1d250b955a447d8079b72cd51e6870ba324
-SHA256: ea872554886a9b26d9600ef1ca33ef8c36b145a47003e81270b9adf781d2f102
-Homepage: https://stategraph.com
-Description: Terraform state management and visualization CLI
- Stategraph provides tools for managing and visualizing Terraform state,
- including state diffing, querying, and visualization capabilities.
-
-Package: stategraph
 Version: 4.0.5
 Architecture: arm64
 Maintainer: Stategraph <support@stategraph.com>
@@ -63,6 +49,20 @@ Size: 30769478
 MD5sum: 6d4438bfcd627422d6e5693ab960c17a
 SHA1: 4d1734f537ffcc8e433a3db2bf5116f4fafdefa4
 SHA256: e8182a8f61df3d26bbecf02817b629921994a4583cb627dbd512865e9fef62ca
+Homepage: https://stategraph.com
+Description: Terraform state management and visualization CLI
+ Stategraph provides tools for managing and visualizing Terraform state,
+ including state diffing, querying, and visualization capabilities.
+
+Package: stategraph
+Version: 4.0.9
+Architecture: arm64
+Maintainer: Stategraph <support@stategraph.com>
+Filename: pool/stategraph_4.0.9_arm64.deb
+Size: 30770062
+MD5sum: 1668734a6be177b8ee05641eb88820d0
+SHA1: c4c6aaf79b6bf9d0d4a7b2b2ffee85c0ceab4b7c
+SHA256: 57e20be65df213cf0dd77b43b0a2ae912c10aa8a9af9f98d639541bb59d652c0
 Homepage: https://stategraph.com
 Description: Terraform state management and visualization CLI
  Stategraph provides tools for managing and visualizing Terraform state,
