@@ -5,19 +5,19 @@ Codename: stable
 Architectures: amd64 arm64
 Components: main
 Description: Stategraph APT Repository
-Date: Wed, 23 Dec 2026 11:12:49 +0000
+Date: Wed, 23 Dec 2026 20:17:29 +0000
 MD5Sum:
- 0f6bc7943e39cd54212ece4032444ca8     2800 main/binary-amd64/Packages
- 934b453655a2030aad3d04f097624838      811 main/binary-amd64/Packages.gz
- 0b0dc66ff37a6637d3580406d816fc46     2800 main/binary-arm64/Packages
- fa04a6f224af6ec52b117df95007bd5d      809 main/binary-arm64/Packages.gz
+ 5749084c21553af1dbb4aacad95a9b32     2800 main/binary-amd64/Packages
+ 83682bdab03bc2d14bccc70837950c39      806 main/binary-amd64/Packages.gz
+ 99c97dd52f37ae01c222a6906cf54c98     2800 main/binary-arm64/Packages
+ 4e00ee790bf17af7b0ce647c8ba6533f      807 main/binary-arm64/Packages.gz
 SHA1:
- 88822e055799d681a9a67c76508bbcd890dc63f1     2800 main/binary-amd64/Packages
- 647176cd0a67b8d15e26e0b0b4400836168ba669      811 main/binary-amd64/Packages.gz
- 1a491382eda3fa449aa95bd7b37806ddcac6408f     2800 main/binary-arm64/Packages
- f3f6bbe5852f7da1ebf341e8449c3dade8ca9665      809 main/binary-arm64/Packages.gz
+ 9b0a4479635efc5aff6260bb718b43b9572e440c     2800 main/binary-amd64/Packages
+ c2a95a9acf0892ba4649d3d0e9ea6ae6ff43920b      806 main/binary-amd64/Packages.gz
+ 175873c8095a4828d4bb6c50f8452749efd62135     2800 main/binary-arm64/Packages
+ ea8a68564be56d243f4a4a19a32871ff044c0e3f      807 main/binary-arm64/Packages.gz
 SHA256:
- 723b27eef7e282521d5c551d44226ce6a05fa92afd6ca889df3d46b68f9ced7d     2800 main/binary-amd64/Packages
- ea9d6a9f6c973b4c9120aac723d4081051ded565bc89a50b18c734c90ea55aeb      811 main/binary-amd64/Packages.gz
- 051e3c2b27db8dffd5f8e54c68c22e9f2ce70e32660b15aafd1a40e5cba0541e     2800 main/binary-arm64/Packages
- ee4875217bfc813971137929b071651c801c9b37b4e54cf88f5ad09b298c18b7      809 main/binary-arm64/Packages.gz
+ fc327ca48983e5c9638dcb49da7cc251ec03cccf76627d095c6aea53f2cd5370     2800 main/binary-amd64/Packages
+ 397567dc3a7906c2fda40903737ad544b2c489c7e1dc366d2c8aeaf837c7610d      806 main/binary-amd64/Packages.gz
+ 1e6588ea1753b2bfc4b5af4b7f1f37f141d3a0d8bdd05a4dce2a404470c3530a     2800 main/binary-arm64/Packages
+ 79fde314df3734335972d4aa7c673ea9950870974b495ad0a28a359da57dad3f      807 main/binary-arm64/Packages.gz
